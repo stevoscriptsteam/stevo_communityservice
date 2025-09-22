@@ -1,0 +1,32 @@
+{
+    "commands": {
+        "sentence" : "serviciocomunitario",
+        "removesentence": "eliminarsc",
+        "getSentence" : "obtenerserviciocomunitario"
+    },
+
+    "notify" : {
+        "sentencedTarget" : "Condenado a %s",
+        "removedTarget": "Condena eliminada",
+        "jailYourself": "¡No puedes encarcelarte a ti mismo!",
+        "targetAlreadySentenced" : "¡El jugador ya ha sido condenado!",
+        "targetDoesntExist" : "¡No se pudo encontrar un jugador con ese ID!",
+        "notPolice" : "¡No eres policía!",
+        "sentenced" : "Has sido enviado a servicio comunitario por %s acciones",
+        "sentBack" : "¡Has sido devuelto al servicio comunitario!",
+        "finished" : "Has terminado tu servicio comunitario, ¡compórtate!",
+        "finishedTask" : "Has completado una tarea, quedan %s."
+    },
+
+    "input" : {
+        "playerIdTitle" : "ID del jugador",
+        "playerId" : "ID del jugador al que deseas condenar",
+        "removeplayerId": "ID de la condena del jugador que quieres eliminar",
+        "actionsTitle" : "Acciones",
+        "actions" : "Número de acciones por las que deseas condenar al jugador."
+    },
+
+    "textUI" : {
+        "startTask" : "[E] Comenzar tarea"
+    }
+}

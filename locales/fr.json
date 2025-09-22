@@ -1,0 +1,32 @@
+{
+    "commands": {
+        "sentence" : "service",
+        "removesentence": "retirersc",
+        "getSentence" : "recupservice"
+    },
+
+    "notify" : {
+        "sentencedTarget" : "Condamné à %s",
+        "removedTarget": "Peine supprimée",
+        "jailYourself": "Vous ne pouvez pas vous emprisonner !",
+        "targetAlreadySentenced" : "Le joueur a déjà été condamné !",
+        "targetDoesntExist" : "Aucun joueur trouvé avec cet identifiant !",
+        "notPolice" : "Vous n'êtes pas policier !",
+        "sentenced" : "Vous avez été envoyé aux travaux d'intérêt général pour %s actions",
+        "sentBack" : "Vous avez été renvoyé aux travaux d'intérêt général !",
+        "finished" : "Vous avez terminé vos travaux d'intérêt général, tenez-vous bien !",
+        "finishedTask" : "Vous avez terminé une tâche, il en reste %s."
+    },
+
+    "input" : {
+        "playerIdTitle" : "ID du joueur",
+        "playerId" : "ID du joueur que vous souhaitez condamner",
+        "removeplayerId": "ID de la peine du joueur que vous souhaitez retirer",
+        "actionsTitle" : "Actions",
+        "actions" : "Nombre d'actions pour lesquelles vous souhaitez condamner le joueur."
+    },
+
+    "textUI" : {
+        "startTask" : "[E] Commencer la tâche"
+    }
+}

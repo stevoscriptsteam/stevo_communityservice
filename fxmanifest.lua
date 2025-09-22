@@ -5,7 +5,7 @@ lua54 'yes'
 
 author "Stevo Scripts | Kayne"
 description 'Community Service System.'
-version '1.0.1'
+version '1.0.2'
 
 shared_scripts {
     '@ox_lib/init.lua'
