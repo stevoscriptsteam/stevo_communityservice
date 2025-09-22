@@ -1,0 +1,32 @@
+{
+    "commands": {
+        "sentence" : "taakstraf",
+        "removesentence": "verwijderts",
+        "getSentence" : "haaltaakstraf"
+    },
+
+    "notify" : {
+        "sentencedTarget" : "Veroordeeld tot %s",
+        "removedTarget": "Straf verwijderd",
+        "jailYourself": "Je kunt jezelf niet opsluiten!",
+        "targetAlreadySentenced" : "Speler is al veroordeeld!",
+        "targetDoesntExist" : "Geen speler gevonden met dat ID!",
+        "notPolice" : "Je bent geen politieagent!",
+        "sentenced" : "Je bent naar de taakstraf gestuurd voor %s acties",
+        "sentBack" : "Je bent teruggestuurd naar de taakstraf!",
+        "finished" : "Je hebt je taakstraf voltooid, gedraag je!",
+        "finishedTask" : "Je hebt een taak voltooid, nog %s te gaan."
+    },
+
+    "input" : {
+        "playerIdTitle" : "Speler ID",
+        "playerId" : "ID van de speler die je wilt veroordelen",
+        "removeplayerId": "ID van de straf van de speler die je wilt verwijderen",
+        "actionsTitle" : "Acties",
+        "actions" : "Aantal acties waarvoor je de speler wilt veroordelen."
+    },
+
+    "textUI" : {
+        "startTask" : "[E] Taak starten"
+    }
+}
